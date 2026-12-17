@@ -1,0 +1,267 @@
+/* ==========================================================================
+   FLORASENSE — BOTANICAL GLASS SANCTUARY DESIGN SYSTEM
+   Colors:
+   - Dark Forest Primary: #0A3323
+   - Moss Green Growth Accent: #839958
+   - Midnight Green: #105666
+   - Rosy Brown: #D3968C
+   - Vibrant Peony: #E88D9F
+   - Petal Blossom: #F7D6DE
+   - Dew Pink Mist: #FFF0F4
+   - Warm Beige Neutral: #F7F4D5 / #FBF9EC
+   ========================================================================== */
+
+:root {
+    --forest-primary: #0A3323;
+    --forest-deep: #062116;
+    --moss-accent: #839958;
+    --midnight-teal: #105666;
+    --rosy-brown: #D3968C;
+    --vibrant-peony: #E88D9F;
+    --petal-blossom: #F7D6DE;
+    --dew-pink: #FFF0F4;
+    --warm-beige: #F7F4D5;
+    --cream-surface: #F8F6E8;
+    --glass-dark: rgba(10, 51, 35, 0.65);
+    --glass-teal: rgba(16, 86, 102, 0.45);
+    --glass-light: rgba(255, 255, 255, 0.78);
+    --glass-border-pink: rgba(247, 214, 222, 0.35);
+    --glass-border-moss: rgba(131, 153, 88, 0.25);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #F8F6E8;
+    color: #0A3323;
+    overflow-x: hidden;
+}
+
+/* Deep Forest Botanical Hero Sanctuary Canvas */
+.sanctuary-hero-bg {
+    background:
+        radial-gradient(circle at 82% 18%, rgba(232, 141, 159, 0.22) 0%, transparent 42%),
+        radial-gradient(circle at 18% 78%, rgba(131, 153, 88, 0.28) 0%, transparent 48%),
+        radial-gradient(circle at 50% 45%, rgba(16, 86, 102, 0.45) 0%, transparent 65%),
+        linear-gradient(145deg, #062217 0%, #0A3323 52%, #0d3e2e 100%);
+    position: relative;
+}
+
+/* Cream / Warm Beige Sanctuary Section with Ambient Floral & Moss Glows */
+.sanctuary-light-bg {
+    background:
+        radial-gradient(circle at 10% 15%, rgba(247, 214, 222, 0.55) 0%, transparent 38%),
+        radial-gradient(circle at 90% 25%, rgba(184, 207, 136, 0.35) 0%, transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(211, 150, 140, 0.22) 0%, transparent 45%),
+        linear-gradient(180deg, #FBF9EE 0%, #F6F3DF 50%, #F9F7EB 100%);
+}
+
+/* Frosted Glass Navigation Bar */
+.glass-navbar {
+    background: rgba(10, 51, 35, 0.88);
+    backdrop-filter: blur(22px) saturate(170%);
+    -webkit-backdrop-filter: blur(22px) saturate(170%);
+    border-bottom: 1px solid rgba(247, 214, 222, 0.18);
+    box-shadow: 0 10px 30px -6px rgba(4, 20, 14, 0.35);
+}
+
+.glass-nav-capsule {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(247, 214, 222, 0.22);
+    border-radius: 9999px;
+    padding: 0.35rem;
+}
+
+/* Layer 1: Dark Frosted Glass Panel (over Deep Forest Canvas) */
+.glass-panel-dark {
+    background: linear-gradient(135deg, rgba(10, 51, 35, 0.68) 0%, rgba(16, 86, 102, 0.48) 100%);
+    backdrop-filter: blur(22px) saturate(165%);
+    -webkit-backdrop-filter: blur(22px) saturate(165%);
+    border-top: 1px solid rgba(247, 214, 222, 0.34);
+    border-left: 1px solid rgba(247, 214, 222, 0.28);
+    border-right: 1px solid rgba(131, 153, 88, 0.22);
+    border-bottom: 1px solid rgba(131, 153, 88, 0.22);
+    box-shadow: 0 16px 36px -6px rgba(4, 20, 14, 0.5);
+}
+
+/* Layer 2: Floating Glass Vitrine Card (over Light / Warm Beige Canvas) */
+.glass-vitrine-light {
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(20px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(160%);
+    border: 1px solid rgba(211, 150, 140, 0.26);
+    box-shadow:
+        0 14px 34px -8px rgba(10, 51, 35, 0.08),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.9);
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-vitrine-light:hover {
+    transform: translateY(-5px);
+    border-color: rgba(232, 141, 159, 0.55);
+    box-shadow:
+        0 22px 44px -10px rgba(10, 51, 35, 0.14),
+        0 4px 20px -2px rgba(232, 141, 159, 0.2),
+        inset 0 1px 0 0 rgba(255, 255, 255, 1);
+}
+
+/* Frosted Hero Image Frame (Greenhouse Vitrine) */
+.greenhouse-frame {
+    background: linear-gradient(145deg, rgba(255, 240, 244, 0.18) 0%, rgba(16, 86, 102, 0.32) 100%);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    border: 1.5px solid rgba(247, 214, 222, 0.38);
+    box-shadow: 0 24px 54px -10px rgba(2, 14, 10, 0.65);
+    border-radius: 2.25rem;
+}
+
+/* Frosted Floating Pill Inside Hero Image */
+.glass-floating-pill {
+    background: rgba(255, 248, 250, 0.88);
+    backdrop-filter: blur(18px) saturate(180%);
+    -webkit-backdrop-filter: blur(18px) saturate(180%);
+    border: 1px solid rgba(232, 141, 159, 0.45);
+    box-shadow: 0 12px 28px -4px rgba(10, 51, 35, 0.32);
+}
+
+/* Buttons */
+.btn-peony {
+    background: linear-gradient(135deg, #E88D9F 0%, #D3968C 100%);
+    color: #FFF0F4;
+    border: 1px solid rgba(255, 240, 244, 0.45);
+    box-shadow: 0 8px 22px -4px rgba(232, 141, 159, 0.48);
+    transition: all 0.25s ease;
+}
+
+.btn-peony:hover {
+    background: linear-gradient(135deg, #ed9bab 0%, #dca39a 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -4px rgba(232, 141, 159, 0.65);
+}
+
+.btn-moss {
+    background: linear-gradient(135deg, #839958 0%, #6d8345 100%);
+    color: #F7F4D5;
+    border: 1px solid rgba(247, 244, 213, 0.3);
+    box-shadow: 0 8px 20px -4px rgba(131, 153, 88, 0.42);
+    transition: all 0.25s ease;
+}
+
+.btn-moss:hover {
+    background: linear-gradient(135deg, #91a864 0%, #78904d 100%);
+    transform: translateY(-2px);
+}
+
+.btn-forest {
+    background: linear-gradient(135deg, #0A3323 0%, #105666 100%);
+    color: #F7F4D5;
+    border: 1px solid rgba(166, 208, 185, 0.3);
+    box-shadow: 0 8px 22px -4px rgba(10, 51, 35, 0.35);
+    transition: all 0.25s ease;
+}
+
+.btn-forest:hover {
+    opacity: 0.95;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -4px rgba(10, 51, 35, 0.5);
+}
+
+.btn-warm-beige {
+    background: #F7F4D5;
+    color: #0A3323;
+    border: 1px solid rgba(247, 214, 222, 0.5);
+    box-shadow: 0 6px 18px -4px rgba(4, 20, 14, 0.3);
+    transition: all 0.25s ease;
+}
+
+.btn-warm-beige:hover {
+    background: #FFF0F4;
+    transform: translateY(-2px);
+}
+
+.btn-glass-secondary {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    color: #F7F4D5;
+    border: 1px solid rgba(247, 214, 222, 0.32);
+    transition: all 0.25s ease;
+}
+
+.btn-glass-secondary:hover {
+    background: rgba(247, 214, 222, 0.18);
+    border-color: rgba(232, 141, 159, 0.6);
+}
+
+/* Badges & Pills */
+.badge-peony {
+    background: linear-gradient(135deg, #E88D9F 0%, #D3968C 100%);
+    color: #FFF0F4;
+    box-shadow: 0 4px 12px rgba(232, 141, 159, 0.35);
+}
+
+.badge-petal {
+    background: rgba(247, 214, 222, 0.85);
+    color: #682836;
+    border: 1px solid rgba(232, 141, 159, 0.45);
+}
+
+.badge-moss {
+    background: rgba(131, 153, 88, 0.2);
+    color: #3a4d15;
+    border: 1px solid rgba(131, 153, 88, 0.4);
+}
+
+.badge-midnight {
+    background: rgba(16, 86, 102, 0.15);
+    color: #105666;
+    border: 1px solid rgba(16, 86, 102, 0.3);
+}
+
+/* Spec Micro-Grid inside Plant Cards */
+.spec-pod-beige {
+    background: rgba(247, 244, 213, 0.65);
+    border: 1px solid rgba(131, 153, 88, 0.22);
+}
+
+/* Search Capsule */
+.search-capsule-glass {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1.5px solid rgba(247, 214, 222, 0.55);
+    box-shadow: 0 12px 32px -6px rgba(4, 20, 14, 0.25);
+    transition: all 0.25s ease;
+}
+
+.search-capsule-glass:focus-within {
+    border-color: #E88D9F;
+    box-shadow: 0 0 0 4px rgba(232, 141, 159, 0.25), 0 14px 34px -6px rgba(4, 20, 14, 0.3);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #0A3323;
+}
+::-webkit-scrollbar-thumb {
+    background: #839958;
+    border-radius: 9999px;
+    border: 2px solid #0A3323;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #E88D9F;
+}
